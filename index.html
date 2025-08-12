@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Connect Four — HTML/CSS/JS</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Connect Four</h1>
+        <div class="controls">
+          <div class="info" id="status">Player Pink's turn</div>
+          <button id="restart">Restart</button>
+        </div>
+      </header>
+
+      <div class="board-wrap">
+        <div class="col-indicators" id="colBtns"></div>
+        <div class="board" id="board" aria-label="Connect Four board"></div>
+      </div>
+
+      <div class="footer">
+        <div>Local 2-player — click a column to drop a piece</div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
