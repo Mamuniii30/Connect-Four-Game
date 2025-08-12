@@ -22,8 +22,8 @@ Two players take turns dropping discs into a grid — **Yellow** vs **Pink** —
 
 ## 🛠️ Future Improvements
 - Add AI for single-player mode
-- Add restart/reset button
 - Add score tracking
+- Add sound effects for moves and wins
 
 ---
 
